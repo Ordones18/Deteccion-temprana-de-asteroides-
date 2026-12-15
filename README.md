@@ -11,7 +11,7 @@ Sistema de aprendizaje automático y visualización orbital 3D para la clasifica
 
 ## Stack tecnológico
 
-- **Lenguaje:** Python 3.9+
+- **Lenguaje:** Python 3.9++
 - **Deep Learning y ML:** TensorFlow / Keras, Scikit-learn, Imbalanced-learn (SMOTE)
 - **Procesamiento de Datos:** Pandas, NumPy, Jupyter Notebooks
 - **Visualización Web:** HTML5, CSS3, JavaScript (`asteroides.html`)
