@@ -31,9 +31,6 @@ Deteccion-temprana-de-asteroides-/
 └── asteroides.html                       # Interfaz web de visualización 3D
 ```
 
-## Capturas de pantalla
-
-[Agregar captura aquí]
 
 ## Instalación y ejecución local
 
